@@ -1,0 +1,13 @@
+yfinance==0.2.38
+pandas==2.2.2
+numpy==1.26.4
+plotly==5.22.0
+dash==2.17.1
+dash-bootstrap-components==1.6.0
+scikit-learn==1.5.0
+ta==0.11.0
+requests==2.32.3
+python-dotenv==1.0.1
+sqlalchemy==2.0.30
+apscheduler==3.10.4
+pytest==8.2.2
